@@ -4,7 +4,7 @@ Generative AI mini-project AI-41 (T.I.M.E. Placement Training). A Streamlit app 
 records with pandas and writes personalised, accurate thank-you letters and a monthly board summary with the
 Groq API.
 
-**Live app:** `<paste your Streamlit Community Cloud link here>`
+**Live app:** https://my-ai-portfolio-template-tucphphxqmwhkb9wvbwmns.streamlit.app/
 
 ## 1. Problem and dataset source
 
