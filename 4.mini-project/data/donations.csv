@@ -1,0 +1,131 @@
+donation_id,donor_ref,campaign,amount,donated_on,donor_type,first_time
+DN-0001,D-009,Education,150000,2026-01-06,Corporate,Yes
+DN-0002,D-040,Health,10000,2026-01-09,Individual,Yes
+DN-0003,D-002,Relief,50000,2026-01-10,Corporate,Yes
+DN-0004,D-008,Relief,75000,2026-01-11,Corporate,Yes
+DN-0005,D-031,Health,5000,2026-01-11,Individual,No
+DN-0006,D-008,Women Empowerment,25000,2026-01-17,Corporate,No
+DN-0007,D-023,Education,500,2026-01-21,Individual,No
+DN-0008,D-012,Education,50000,2026-01-27,Corporate,Yes
+DN-0009,D-019,Clean Water,2500,2026-01-28,Individual,Yes
+DN-0010,D-024,Women Empowerment,1500,2026-01-30,Individual,Yes
+DN-0011,D-053,Women Empowerment,5000,2026-02-06,Individual,Yes
+DN-0012,D-062,Health,1000,2026-02-06,Individual,Yes
+DN-0013,D-032,Education,2000,2026-02-11,Individual,Yes
+DN-0014,D-056,Education,2000,2026-02-13,Individual,Yes
+DN-0015,D-035,Health,5000,2026-02-15,Individual,No
+DN-0016,D-052,Education,1500,2026-02-16,Individual,Yes
+DN-0017,D-007,Relief,150000,2026-02-17,Corporate,Yes
+DN-0018,D-039,Education,1500,2026-02-17,Individual,Yes
+DN-0019,D-020,Education,1500,2026-02-18,Individual,Yes
+DN-0020,D-050,Health,2500,2026-02-18,Individual,Yes
+DN-0021,D-017,Education,2000,2026-02-20,Individual,No
+DN-0022,D-011,Education,25000,2026-02-27,Corporate,Yes
+DN-0023,D-041,Health,1000,2026-02-27,Individual,Yes
+DN-0024,D-069,Health,1500,2026-02-28,Individual,Yes
+DN-0025,D-025,Health,500,2026-03-02,Individual,Yes
+DN-0026,D-061,Relief,7500,2026-03-03,Individual,No
+DN-0027,D-046,Relief,500,2026-03-20,Individual,Yes
+DN-0028,D-012,Relief,150000,2026-03-23,Corporate,No
+DN-0029,D-021,Education,7500,2026-03-23,Individual,Yes
+DN-0030,D-069,Relief,5000,2026-03-24,Individual,No
+DN-0031,D-057,Education,5000,2026-03-26,Individual,Yes
+DN-0032,D-061,Education,5000,2026-03-27,Individual,No
+DN-0033,D-018,Women Empowerment,1000,2026-04-01,Individual,Yes
+DN-0034,D-020,Relief,2000,2026-04-01,Individual,No
+DN-0035,D-057,Health,5000,2026-04-02,Individual,No
+DN-0036,D-069,Education,5000,2026-04-03,Individual,No
+DN-0037,D-011,Women Empowerment,50000,2026-04-06,Corporate,No
+DN-0038,D-016,Health,5000,2026-04-09,Individual,No
+DN-0039,D-003,Relief,100000,2026-04-10,Corporate,Yes
+DN-0040,D-054,Education,2500,2026-04-14,Individual,Yes
+DN-0041,D-017,,1500,2026-04-17,Individual,No
+DN-0042,D-056,Women Empowerment,7500,2026-04-21,Individual,No
+DN-0043,D-044,Health,5000,2026-04-27,Individual,Yes
+DN-0044,D-002,Health,1000000,2026-04-30,Corporate,No
+DN-0045,D-013,Relief,2000,2026-04-30,Individual,Yes
+DN-0046,D-054,Women Empowerment,1000,2026-05-03,Individual,No
+DN-0047,D-070,Education,1000,2026-05-03,Individual,Yes
+DN-0048,D-028,Education,500,2026-05-04,Individual,No
+DN-0049,D-004,Women Empowerment,150000,2026-05-07,Corporate,No
+DN-0050,D-032,Education,15000,2026-05-10,Individual,No
+DN-0051,D-035,Education,1000,2026-05-16,Individual,No
+DN-0052,D-036,Health,1500,2026-05-19,Individual,No
+DN-0053,D-064,Health,1500,2026-05-19,Individual,Yes
+DN-0054,D-068,Education,1500,2026-05-19,Individual,No
+DN-0055,D-003,Clean Water,50000,2026-05-22,Corporate,No
+DN-0056,D-032,Education,5000,2026-05-22,Individual,No
+DN-0057,D-030,Clean Water,5000,2026-05-24,Individual,No
+DN-0058,D-046,Education,2500,2026-05-24,Individual,No
+DN-0059,D-031,Clean Water,5000,2026-05-29,Individual,No
+DN-0060,D-037,Clean Water,1000,2026-05-30,Individual,Yes
+DN-0061,D-042,Relief,5000,2026-05-31,Individual,Yes
+DN-0062,D-047,Education,1000,2026-06-03,Individual,No
+DN-0063,D-003,Health,250000,2026-06-05,Corporate,No
+DN-0064,D-036,Health,1500,2026-06-05,Individual,No
+DN-0065,D-028,Clean Water,2500,2026-06-07,Individual,No
+DN-0066,D-012,Women Empowerment,25000,2026-06-11,Corporate,No
+DN-0067,D-050,Health,5000,2026-06-13,Individual,No
+DN-0068,D-057,Clean Water,15000,2026-06-13,Individual,No
+DN-0069,D-004,Relief,25000,2026-06-14,Corporate,No
+DN-0070,D-067,Women Empowerment,500,2026-06-14,Individual,Yes
+DN-0071,D-012,Clean Water,75000,2026-06-16,Corporate,No
+DN-0072,D-050,Education,5000,2026-06-17,Individual,No
+DN-0073,D-064,Health,1000,2026-06-27,Individual,No
+DN-0074,D-068,Women Empowerment,7500,2026-06-27,Individual,No
+DN-0075,D-011,Health,25000,2026-06-29,Corporate,No
+DN-0076,D-006,Relief,150000,2026-06-30,Corporate,Yes
+DN-0077,D-012,Health,150000,2026-07-01,Corporate,No
+DN-0078,D-032,Clean Water,2000,2026-07-12,Individual,No
+DN-0079,D-028,Education,10000,2026-07-13,Individual,No
+DN-0080,D-020,Education,2000,2026-07-16,Individual,No
+DN-0081,D-049,Clean Water,1000,2026-07-17,Individual,Yes
+DN-0082,D-024,Women Empowerment,500,2026-07-18,Individual,No
+DN-0083,D-053,Relief,500,2026-07-22,Individual,No
+DN-0084,D-066,Health,25000,2026-07-22,Individual,Yes
+DN-0085,D-053,Health,15000,2026-07-24,Individual,No
+DN-0086,D-005,Education,150000,2026-07-25,Corporate,Yes
+DN-0087,D-022,Health,500,2026-07-25,Individual,No
+DN-0088,D-047,Relief,5000,2026-07-30,Individual,No
+DN-0089,D-014,Women Empowerment,25000,2026-07-31,Individual,Yes
+DN-0090,D-028,Health,1000,2026-08-01,Individual,No
+DN-0091,D-042,Relief,10000,2026-08-07,Individual,No
+DN-0092,D-060,Education,1000,2026-08-08,Individual,Yes
+DN-0093,D-003,Education,100000,2026-08-10,Corporate,No
+DN-0094,D-013,Education,15000,2026-08-12,Individual,No
+DN-0095,D-036,Women Empowerment,2000,2026-08-13,Individual,No
+DN-0096,D-048,Health,10000,2026-08-19,Individual,Yes
+DN-0097,D-030,Education,500,2026-08-23,Individual,No
+DN-0098,D-067,Health,500,2026-08-25,Individual,No
+DN-0099,D-010,Health,250000,2026-09-01,Corporate,Yes
+DN-0100,D-059,Education,1000,2026-09-02,Individual,Yes
+DN-0101,D-061,Education,1500,2026-09-05,Individual,No
+DN-0102,D-019,Relief,1000,2026-09-10,Individual,No
+DN-0103,D-004,Education,250000,2026-09-13,Corporate,No
+DN-0104,D-055,Relief,10000,2026-09-15,Individual,Yes
+DN-0105,D-023,Relief,2000,2026-09-19,Individual,No
+DN-0106,D-022,Clean Water,5000,2026-09-29,Individual,No
+DN-0107,D-007,Women Empowerment,150000,2026-10-01,Corporate,No
+DN-0108,D-052,Women Empowerment,1500,2026-10-04,Individual,No
+DN-0109,D-058,Relief,500,2026-10-05,Individual,Yes
+DN-0110,D-040,Clean Water,1000,2026-10-08,Individual,No
+DN-0111,D-003,Clean Water,25000,2026-10-18,Corporate,No
+DN-0112,D-066,Health,2500,2026-10-18,Individual,No
+DN-0113,D-037,Health,2000,2026-10-23,Individual,No
+DN-0114,D-022,Relief,1000,2026-10-26,Individual,No
+DN-0115,D-061,Women Empowerment,1000,2026-10-28,Individual,No
+DN-0116,D-066,Education,1500,2026-10-30,Individual,No
+DN-0117,D-068,Clean Water,1500,2026-10-31,Individual,No
+DN-0118,D-008,Education,100000,2026-11-03,Corporate,No
+DN-0119,D-011,Health,150000,2026-11-04,Corporate,No
+DN-0120,D-026,Education,10000,2026-11-05,Individual,Yes
+DN-0121,D-035,Relief,1000,2026-11-08,Individual,No
+DN-0122,D-059,Health,500,2026-11-08,Individual,No
+DN-0123,D-037,Clean Water,1000,2026-11-10,Individual,No
+DN-0124,D-003,Education,50000,2026-11-12,Corporate,No
+DN-0125,D-052,Education,2000,2026-11-12,Individual,No
+DN-0126,D-005,Relief,50000,2026-11-13,Corporate,No
+DN-0127,D-008,Health,250000,2026-11-14,Corporate,No
+DN-0128,D-009,Health,50000,2026-11-15,Corporate,No
+DN-0129,D-038,Clean Water,1000,2026-11-22,Individual,Yes
+DN-0130,D-043,Education,1000,2026-11-22,Individual,No
