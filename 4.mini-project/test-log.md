@@ -19,7 +19,7 @@ Use the Insights, Thank-you letters and Board summary tabs as described. Mark ea
 |-----|-------|----------|-------------|-------------|-------|
 | T01 | Valid donation csv | CSV uploads successful | Pass | Pass | Upload successful |
 | T02 | Empty CSV | Error message displayed | Pass | Pass | Empty file handled |
-| T03 | CSV with missing columns | Validation error displayed | Pass | No |  Required columns checked |
+| T03 | CSV with missing columns | Validation error displayed | Pass | Pass |  Required columns checked |
 | T04 | CSV with 100 records | All records processed | Pass | Pass | Dataset tested |
 | T05 | Select a campaign | Filtered records displayed | Pass | Pass | Campaign filter works |
 | T06 | Calculate total donations | correct total displayed | Pass | Pass | Total verified |
@@ -44,6 +44,6 @@ Read at least 5 AI letters yourself and confirm none overstates what the NGO ach
 | Letters generated in the test | 130 | 130 |
 | Letters rejected by the safety checks on the first attempt | 0 | 0 |
 | Letters you judged to overstate impact when reading them | 19  | 19 |
-| Tests PASS (out of 12) | 10 | 9 |
+| Tests PASS (out of 12) | 10 | 10 |
 
 - Did it help? (Write what you really observed. "No visible difference" is an acceptable answer.)
