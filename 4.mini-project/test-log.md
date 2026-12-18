@@ -16,7 +16,7 @@ Setup: `streamlit run app.py`, tick "Use the bundled sample data", prompt versio
 Use the Insights, Thank-you letters and Board summary tabs as described. Mark each row PASS or FAIL.
 
 | ID  | Input | Expected | Result (v1) | Result (v2) | Notes |
-|-----|-------|----------|-------------|-------|
+|-----|-------|----------|-------------|-------------|-------|
 | T01 | Valid donation csv | CSV uploads successful | Pass | Pass | Upload successful |
 | T02 | Empty CSV | Error message displayed | Pass | Pass | Empty file handled |
 | T03 | CSV with missing columns | Validation error displayed | Pass | No |  Required columns checked |
