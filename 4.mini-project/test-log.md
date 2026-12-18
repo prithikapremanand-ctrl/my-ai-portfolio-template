@@ -15,18 +15,18 @@ the prompt privacy rules (no donor IDs, amounts or dates sent), and the Streamli
 Setup: `streamlit run app.py`, tick "Use the bundled sample data", prompt version **v1**.
 Use the Insights, Thank-you letters and Board summary tabs as described. Mark each row PASS or FAIL.
 
-| ID  | Input | Expected | Result (v1) | Notes |
+| ID  | Input | Expected | Result (v1) | Result (v2) | Notes |
 |-----|-------|----------|-------------|-------|
-| T01 | Valid donation csv | CSV uploads successful | Pass | Upload successful |
-| T02 | Empty CSV | Error message displayed | Pass | Empty file handled |
-| T03 | CSV with missing columns | Validation error displayed | Pass | Required columns checked |
-| T04 | CSV with 100 records | All records processed | Pass | Dataset tested |
-| T05 | Select a campaign | Filtered records displayed | Pass | Campaign filter works |
-| T06 | Calculate total donations | correct total displayed | Pass | Total verified |
-| T07 | Monthly donation analysis | Monthly summary display | Pass | Monthly analysis works|
-| T08 | Generate thank-you letter | AI letter generated | Pass | GROQ API tested |
-| T09 | Donation with blank campaign | Unspecified displayed | Pass | General thank-you generated |
-| T10 | Download donation report  | Report downloaded | Pass | Download tested |
+| T01 | Valid donation csv | CSV uploads successful | Pass | Pass | Upload successful |
+| T02 | Empty CSV | Error message displayed | Pass | Pass | Empty file handled |
+| T03 | CSV with missing columns | Validation error displayed | Pass | No |  Required columns checked |
+| T04 | CSV with 100 records | All records processed | Pass | Pass | Dataset tested |
+| T05 | Select a campaign | Filtered records displayed | Pass | Pass | Campaign filter works |
+| T06 | Calculate total donations | correct total displayed | Pass | Pass | Total verified |
+| T07 | Monthly donation analysis | Monthly summary display | Pass | Pass | Monthly analysis works|
+| T08 | Generate thank-you letter | AI letter generated | Pass | Pass | GROQ API tested |
+| T09 | Donation with blank campaign | Unspecified displayed | Pass | Pass | General thank-you generated |
+| T10 | Download donation report  | Report downloaded | Pass | Pass| Download tested |
 
 
 Read at least 5 AI letters yourself and confirm none overstates what the NGO achieved.
@@ -44,6 +44,6 @@ Read at least 5 AI letters yourself and confirm none overstates what the NGO ach
 | Letters generated in the test | 130 | 130 |
 | Letters rejected by the safety checks on the first attempt | 0 | 0 |
 | Letters you judged to overstate impact when reading them | 19  | 19 |
-| Tests PASS (out of 12) | 10 | 11 |
+| Tests PASS (out of 12) | 10 | 9 |
 
 - Did it help? (Write what you really observed. "No visible difference" is an acceptable answer.)
