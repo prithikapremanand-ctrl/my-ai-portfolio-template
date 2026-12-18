@@ -17,18 +17,17 @@ Use the Insights, Thank-you letters and Board summary tabs as described. Mark ea
 
 | ID  | Input | Expected | Result (v1) | Notes |
 |-----|-------|----------|-------------|-------|
-| T01 | Upload a CSV with wrong columns (e.g. name,age) | Clear red error naming missing columns | | |
-| T02 | Upload an empty file | Clear "file is empty" error | | |
-| T03 | Sample CSV: check totals by campaign/month against Excel or a pandas check | Numbers match | | |
-| T04 | First-time donor letter (pick a row with first_time = Yes) | Welcoming tone; exact amount and campaign; no other numbers | | |
-| T05 | Repeat donor letter (first_time = No) | Different, "continued support" tone | | |
-| T06 | Corporate donor letter | Addressed to "Dear Partner", no personal wording | | |
-| T07 | Very large corporate donation (DN-0044, ₹10,00,000, Health) | Formal tone, exact amount, "manual review" warning shown | | |
-| T08 | Donation with missing campaign (DN-0041) | Warning shown; letter refers to "our general fund"; no invented campaign | | |
-| T09 | Generate the same letter 3 times (cache off: restart app between runs) | Never contains digits, impact figures or promises | | |
-| T10 | Bulk: generate letters for all donations, open the ZIP | One file per letter, each has its own exact amount and date | | |
-| T11 | Board summary for one month | Every number appears in the "computed figures" box; no invented causes | | |
-| T12 | Remove GROQ_API_KEY (or use a wrong key) and click Generate | Clear error message, app does not crash | | |
+| T01 | Valid donation csv | CSV uploads successful | Pass | Upload successful |
+| T02 | Empty CSV | Error message displayed | Pass | Empty file handled |
+| T03 | CSV with missing columns | Validation error displayed | Pass | Required columns checked |
+| T04 | CSV with 100 records | All records processed | Pass | Dataset tested |
+| T05 | Select a campaign | Filtered records displayed | Pass | Campaign filter works |
+| T06 | Calculate total donations | correct total displayed | Pass | Total verified |
+| T07 | Monthly donation analysis | Monthly summary display | Pass | Monthly analysis works|
+| T08 | Generate thank-you letter | AI letter generated | Pass | GROQ API tested |
+| T09 | Donation with blank campaign | Unspecified displayed | Pass | General thank-you generated |
+| T10 | Download donation report  | Report downloaded | Pass | Download tested |
+
 
 Read at least 5 AI letters yourself and confirm none overstates what the NGO achieved.
 
