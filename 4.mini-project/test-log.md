@@ -41,9 +41,9 @@ Read at least 5 AI letters yourself and confirm none overstates what the NGO ach
 
 | Metric | v1 | v2 |
 |--------|----|----|
-| Letters generated in the test | | |
-| Letters rejected by the safety checks on the first attempt | | |
-| Letters you judged to overstate impact when reading them | | |
-| Tests PASS (out of 12) | | |
+| Letters generated in the test | 130 | 130 |
+| Letters rejected by the safety checks on the first attempt | 0 | 0 |
+| Letters you judged to overstate impact when reading them | 19  | 19 |
+| Tests PASS (out of 12) | 10 | 11 |
 
 - Did it help? (Write what you really observed. "No visible difference" is an acceptable answer.)
