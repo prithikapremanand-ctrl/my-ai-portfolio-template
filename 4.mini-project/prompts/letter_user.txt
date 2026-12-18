@@ -1,0 +1,8 @@
+Write a thank-you letter for one donation.
+
+Donor type: [[DONOR_TYPE]]
+Campaign name (context only; in the letter always refer to it with {{CAMPAIGN}}): [[CAMPAIGN_NAME]]
+Tone guide: [[TONE_GUIDE]]
+Special notes: [[SPECIAL_NOTES]]
+
+Reply with JSON only, using the keys "subject" and "body".

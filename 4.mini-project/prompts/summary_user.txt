@@ -1,0 +1,3 @@
+Write the board summary using only these FACTS:
+
+[[FACTS]]
