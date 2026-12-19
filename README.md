@@ -1,29 +1,22 @@
 # My AI Portfolio
+
 **Name:** Prithika P
 **Course:** T.I.M.E. Generative AI Module
 **Batch / Year:** 2024-2028
 
-# About Me
-I am a student interested in Artificial Intelligence, Generative AI, and Python-based application development. Through this training, I explored how AI tools can be used for coding, problem-solving, productivity, and building practical applications. I enjoy learning new technologies and applying my knowledge through hands-on projects.
+## About me
+Write 2 to 3 lines about yourself.
 
-# Skills I Learned
-Prompt Engineering and Generative AI
-Python Programming and AI-assisted Coding
-GitHub and Version Control
-AI Tools and API Integration
-Data Processing using Pandas
-Streamlit Application Development
-Testing, Debugging, and Problem-Solving
-Professional Communication and Documentation
+## Skills I learned
+- 
+- 
 
-# My Work
-| Day | Folder | 	What is Inside |
-|-----|--------|-----------------|
-| 1 | day1 | Hallucination log and AI tool comparison | 
-| 2	| 1-prompt-templates |	Five best prompts, before-and-after comparison, and score sheet |
-| 3	| 2-ai-coding |	AI-generated code, debugging, and bug fixes |
-| 4	| 3-productivity	| Summary, professional email, and presentation outline |
-| 5	| 4.mini-project	| NGO Donation Insight & Thank-You Writer |
-| 6 |	5-reflection.md	| What AI did well, where it failed, and what I will do differently |
-
-
+## My work
+| Day | Folder | What is inside |
+|-----|--------|----------------|
+| 1 | [day1](day1/) | Hallucination log, tool comparison |
+| 2 | [1-prompt-templates](1-prompt-templates/) | 5 best prompts, before and after, score sheet |
+| 3-4 | [2-ai-coding](2-ai-coding/) | Code the AI wrote, a bug I found and fixed |
+| 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
+| 5 | [4-mini-project](4-mini-project/) | Team project and my role |
+| 5 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed |
