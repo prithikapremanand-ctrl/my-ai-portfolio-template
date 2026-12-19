@@ -22,5 +22,5 @@ I am a Computer Science Engineering student interested in Artificial Intelligenc
 | 2 | [1-prompt-templates](1-prompt-templates/) | 5 best prompts, before and after, score sheet |
 | 3 | [2-ai-coding](2-ai-coding/) | Code written by AI, a bug I found and fixed |
 | 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
-| 5 | [4-mini-project](4-mini-project/) | Team project and my role |
+| 5 | [4-mini-project](4.mini-project/) | Team project and my role |
 | 6 | [5-reflection.md](5-reflection.md) | What AI did well and where it failed |
