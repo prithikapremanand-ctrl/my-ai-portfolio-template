@@ -1,0 +1,5 @@
+Payment reminder
+Dear Customer,
+Our records show an outstanding payment of INR 1,200.
+Please make the payment by 28 December 2026.
+Invoice number: INV-404

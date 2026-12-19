@@ -1,0 +1,6 @@
+PAYMENT RECEIPT
+Receipt number: RC-202
+Client: Sunrise Traders
+Amount paid: Rs. 2,450
+Status: Paid
+Date: 12 December 2026

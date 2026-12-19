@@ -1,0 +1,5 @@
+Invoice INV-505
+Client name: Maple Design Studio
+Total payable: INR 7,750
+Payment status: Overdue
+Due date: 05 December 2026
